@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing: border-box;
+    }
+    .box{
+        width:400px;
+        height:400px;
+        background-color: blueviolet;
+
+    }
+    .box:hover{
+        background-color: red;
+    }
+    button{
+        width:200px;
+        height:30px;
+        background-color: blue;
+    }
+    button:active{
+        background-color: aqua;
+    }
+    input:focus{
+        background-color: chartreuse;
+    }
+    a:link{
+        color:orangered;
+    }
+    a:visited{
+        color:pink;
+    }
+      .parent :first-child{
+        color:red;
+    }
+      .parent :last-child{
+        color:aqua;
+    }
+      .parent :nth-child(3){
+        color:pink;
+    }
+
+    input:checked{
+        width:100px;
+        height:100px;
+    }
+</style>
+<body>
+    <div class="box"></div>
+    <button>click me</button><br>
+    <input type="text">
+    <a href="https://maps.app.goo.gl/PjsUNKbpFG18n2bj8">Rupp</a>
+        <div class="parent">
+        <h1>this is child 1</h1>
+        <h1>this is child 2</h1>
+        <h1>this is child 3</h1>
+        <h1>this is child 4</h1>
+        <h1>this is child 5</h1>
+    </div><br>
+    <input type="text" placeholder="Enter your name" disabled>
+        <select name="" id="">
+            <option value="a">male</option>
+            <option value="b">female</option>
+            <option value="c" disabled>Other</option>
+        </select>
+        <button disabled>open</button><br>
+    <input type="checkbox">
+</body>
+</html>
